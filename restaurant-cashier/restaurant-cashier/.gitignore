@@ -1,0 +1,9 @@
+# секреты: пароль от БД не загружаем в GitHub
+src/main/resources/db.properties
+
+# IntelliJ IDEA / Maven
+.idea/
+*.iml
+out/
+target/
+*.log
